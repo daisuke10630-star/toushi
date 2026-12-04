@@ -1,69 +1,55 @@
 {
- "generated_at": "2026-12-04 06:01",
- "data_date": "2026-12-03",
+ "generated_at": "2026-12-04 19:38",
+ "data_date": "2026-12-04",
  "universe_size": 605,
  "concentration": {
   "counts": [
    [
-    "機械・電気機器",
+    "輸送用機器・精密機器",
     3
    ],
    [
-    "輸送用機器・精密機器",
-    3
+    "機械・電気機器",
+    2
    ],
    [
     "化学・医薬品",
     2
    ],
    [
-    "繊維・パルプ紙・化学",
-    1
+    "運輸・情報通信・電力・サービス",
+    2
    ],
    [
-    "運輸・情報通信・電力・サービス",
+    "繊維・パルプ紙・化学",
     1
    ]
   ],
   "distinct": 5,
   "top_block": [
-   "機械・電気機器",
+   "輸送用機器・精密機器",
    3
   ]
  },
  "market_regime": {
-  "is_crash_day": false,
-  "change_pct": 0.22,
-  "threshold_pct": -1.75,
-  "note": "本日の市場騰落率 +0.22%（急落の目安: -1.75%以下）"
+  "is_crash_day": true,
+  "change_pct": -1.81,
+  "threshold_pct": -1.76,
+  "note": "本日、市場が-1.81%と急落しました（過去の下位5%水準=-1.76%以下）。過去の検証では、こうした日の翌営業日にモメンタム上位銘柄を買うと成績が上振れする傾向がありました（年10回程度の低頻度・サンプルが薄いため補助的な参考情報です）"
  },
  "etf_timing": {
   "available": true,
   "in_market": true,
   "changed": false,
   "action": "hold",
-  "signal_pct": 0.81,
-  "signal_date": "2026-12-01",
-  "etf_price": 632.1,
-  "etf_change_pct": 0.6,
-  "note": "米国市場（2026-12-01終値時点）が+0.81%。現在の判定は「買い持ち」です。",
+  "signal_pct": -0.04,
+  "signal_date": "2026-12-02",
+  "etf_price": 641.6,
+  "etf_change_pct": 1.5,
+  "note": "米国市場（2026-12-02終値時点）が-0.04%。現在の判定は「買い持ち」です。",
   "action_note": "前回と状態は同じです。既に買い持ちなら、そのまま保有を続けてください（新たな売買は不要です）。"
  },
  "gap_picks": [
-  {
-   "code": "9531",
-   "name": "Tokyo Gas Co.,Ltd.",
-   "sector": "Utilities",
-   "block": "運輸・情報通信・電力・サービス",
-   "entry_price": 7262.0,
-   "entry_date": "2026-12-03",
-   "gap_pct": 5.26,
-   "current_price": 7262.0,
-   "change_pct": 1.04,
-   "return_pct": 0.0,
-   "days_held": 0,
-   "days_remaining": 60
-  },
   {
    "code": "9417",
    "name": "Smartvalue Co., Ltd.",
@@ -72,11 +58,11 @@
    "entry_price": 247.0,
    "entry_date": "2026-12-02",
    "gap_pct": 10.04,
-   "current_price": 252.0,
-   "change_pct": 2.02,
-   "return_pct": 2.02,
-   "days_held": 1,
-   "days_remaining": 59
+   "current_price": 253.0,
+   "change_pct": 0.4,
+   "return_pct": 2.43,
+   "days_held": 2,
+   "days_remaining": 58
   },
   {
    "code": "4527",
@@ -86,11 +72,11 @@
    "entry_price": 2888.0,
    "entry_date": "2026-11-25",
    "gap_pct": 5.07,
-   "current_price": 2670.5,
-   "change_pct": -4.3,
-   "return_pct": -7.53,
-   "days_held": 6,
-   "days_remaining": 54
+   "current_price": 2675.0,
+   "change_pct": 0.17,
+   "return_pct": -7.38,
+   "days_held": 7,
+   "days_remaining": 53
   },
   {
    "code": "4385",
@@ -100,11 +86,11 @@
    "entry_price": 3300.0,
    "entry_date": "2026-11-24",
    "gap_pct": 8.76,
-   "current_price": 3392.0,
-   "change_pct": -2.19,
-   "return_pct": 2.79,
-   "days_held": 7,
-   "days_remaining": 53
+   "current_price": 3365.0,
+   "change_pct": -0.8,
+   "return_pct": 1.97,
+   "days_held": 8,
+   "days_remaining": 52
   },
   {
    "code": "5713",
@@ -114,11 +100,11 @@
    "entry_price": 5567.0,
    "entry_date": "2026-11-24",
    "gap_pct": 5.59,
-   "current_price": 6622.0,
-   "change_pct": 4.84,
-   "return_pct": 18.95,
-   "days_held": 7,
-   "days_remaining": 53
+   "current_price": 6273.0,
+   "change_pct": -5.27,
+   "return_pct": 12.68,
+   "days_held": 8,
+   "days_remaining": 52
   },
   {
    "code": "6674",
@@ -128,11 +114,11 @@
    "entry_price": 3967.0,
    "entry_date": "2026-11-24",
    "gap_pct": 5.44,
-   "current_price": 4465.0,
-   "change_pct": 4.98,
-   "return_pct": 12.55,
-   "days_held": 7,
-   "days_remaining": 53
+   "current_price": 4299.0,
+   "change_pct": -3.72,
+   "return_pct": 8.37,
+   "days_held": 8,
+   "days_remaining": 52
   },
   {
    "code": "8308",
@@ -142,11 +128,11 @@
    "entry_price": 2047.0,
    "entry_date": "2026-11-24",
    "gap_pct": 5.06,
-   "current_price": 2152.5,
-   "change_pct": 1.29,
-   "return_pct": 5.15,
-   "days_held": 7,
-   "days_remaining": 53
+   "current_price": 2094.0,
+   "change_pct": -2.72,
+   "return_pct": 2.3,
+   "days_held": 8,
+   "days_remaining": 52
   },
   {
    "code": "6727",
@@ -159,8 +145,8 @@
    "current_price": 1014.0,
    "change_pct": 0.0,
    "return_pct": 32.55,
-   "days_held": 7,
-   "days_remaining": 53
+   "days_held": 8,
+   "days_remaining": 52
   },
   {
    "code": "4704",
@@ -170,11 +156,11 @@
    "entry_price": 7506.0,
    "entry_date": "2026-11-19",
    "gap_pct": 5.27,
-   "current_price": 8001.0,
-   "change_pct": 1.57,
-   "return_pct": 6.59,
-   "days_held": 9,
-   "days_remaining": 51
+   "current_price": 8238.0,
+   "change_pct": 2.96,
+   "return_pct": 9.75,
+   "days_held": 10,
+   "days_remaining": 50
   },
   {
    "code": "9989",
@@ -184,11 +170,11 @@
    "entry_price": 4217.0,
    "entry_date": "2026-11-16",
    "gap_pct": 6.42,
-   "current_price": 4090.0,
-   "change_pct": -0.15,
-   "return_pct": -3.01,
-   "days_held": 12,
-   "days_remaining": 48
+   "current_price": 4130.0,
+   "change_pct": 0.98,
+   "return_pct": -2.06,
+   "days_held": 13,
+   "days_remaining": 47
   },
   {
    "code": "6951",
@@ -198,11 +184,11 @@
    "entry_price": 6911.0,
    "entry_date": "2026-11-16",
    "gap_pct": 12.84,
-   "current_price": 7539.0,
-   "change_pct": 3.4,
-   "return_pct": 9.09,
-   "days_held": 12,
-   "days_remaining": 48
+   "current_price": 7265.0,
+   "change_pct": -3.63,
+   "return_pct": 5.12,
+   "days_held": 13,
+   "days_remaining": 47
   },
   {
    "code": "7747",
@@ -212,11 +198,11 @@
    "entry_price": 4179.0,
    "entry_date": "2026-11-16",
    "gap_pct": 7.35,
-   "current_price": 4354.0,
-   "change_pct": 1.73,
-   "return_pct": 4.19,
-   "days_held": 12,
-   "days_remaining": 48
+   "current_price": 4302.0,
+   "change_pct": -1.19,
+   "return_pct": 2.94,
+   "days_held": 13,
+   "days_remaining": 47
   },
   {
    "code": "8253",
@@ -226,11 +212,11 @@
    "entry_price": 4857.0,
    "entry_date": "2026-11-16",
    "gap_pct": 16.84,
-   "current_price": 4783.0,
-   "change_pct": 2.42,
-   "return_pct": -1.52,
-   "days_held": 12,
-   "days_remaining": 48
+   "current_price": 4714.0,
+   "change_pct": -1.44,
+   "return_pct": -2.94,
+   "days_held": 13,
+   "days_remaining": 47
   },
   {
    "code": "3591",
@@ -240,11 +226,11 @@
    "entry_price": 3999.0,
    "entry_date": "2026-11-13",
    "gap_pct": 8.87,
-   "current_price": 3713.0,
-   "change_pct": -0.51,
-   "return_pct": -7.15,
-   "days_held": 13,
-   "days_remaining": 47
+   "current_price": 3754.0,
+   "change_pct": 1.1,
+   "return_pct": -6.13,
+   "days_held": 14,
+   "days_remaining": 46
   },
   {
    "code": "6113",
@@ -254,11 +240,11 @@
    "entry_price": 2468.0,
    "entry_date": "2026-11-13",
    "gap_pct": 21.8,
-   "current_price": 2473.0,
-   "change_pct": 4.41,
-   "return_pct": 0.2,
-   "days_held": 13,
-   "days_remaining": 47
+   "current_price": 2349.0,
+   "change_pct": -5.01,
+   "return_pct": -4.82,
+   "days_held": 14,
+   "days_remaining": 46
   },
   {
    "code": "7762",
@@ -268,11 +254,11 @@
    "entry_price": 2020.0,
    "entry_date": "2026-11-13",
    "gap_pct": 10.22,
-   "current_price": 2049.0,
-   "change_pct": 3.85,
-   "return_pct": 1.44,
-   "days_held": 13,
-   "days_remaining": 47
+   "current_price": 1958.0,
+   "change_pct": -4.44,
+   "return_pct": -3.07,
+   "days_held": 14,
+   "days_remaining": 46
   },
   {
    "code": "3182",
@@ -282,11 +268,11 @@
    "entry_price": 1866.0,
    "entry_date": "2026-11-13",
    "gap_pct": 7.17,
-   "current_price": 1688.0,
-   "change_pct": -0.71,
-   "return_pct": -9.54,
-   "days_held": 13,
-   "days_remaining": 47
+   "current_price": 1722.0,
+   "change_pct": 2.01,
+   "return_pct": -7.72,
+   "days_held": 14,
+   "days_remaining": 46
   },
   {
    "code": "4041",
@@ -296,11 +282,11 @@
    "entry_price": 3860.0,
    "entry_date": "2026-11-13",
    "gap_pct": 11.91,
-   "current_price": 4015.0,
-   "change_pct": 1.01,
-   "return_pct": 4.02,
-   "days_held": 13,
-   "days_remaining": 47
+   "current_price": 3920.0,
+   "change_pct": -2.37,
+   "return_pct": 1.55,
+   "days_held": 14,
+   "days_remaining": 46
   },
   {
    "code": "5991",
@@ -310,11 +296,11 @@
    "entry_price": 2920.0,
    "entry_date": "2026-11-13",
    "gap_pct": 9.17,
-   "current_price": 2864.5,
-   "change_pct": 3.96,
-   "return_pct": -1.9,
-   "days_held": 13,
-   "days_remaining": 47
+   "current_price": 2778.0,
+   "change_pct": -3.02,
+   "return_pct": -4.86,
+   "days_held": 14,
+   "days_remaining": 46
   },
   {
    "code": "8511",
@@ -324,11 +310,25 @@
    "entry_price": 2309.0,
    "entry_date": "2026-11-13",
    "gap_pct": 9.04,
-   "current_price": 2232.0,
-   "change_pct": 3.43,
-   "return_pct": -3.33,
-   "days_held": 13,
-   "days_remaining": 47
+   "current_price": 2195.0,
+   "change_pct": -1.66,
+   "return_pct": -4.94,
+   "days_held": 14,
+   "days_remaining": 46
+  },
+  {
+   "code": "9069",
+   "name": "SENKO Group Holdings Co., Ltd.",
+   "sector": "unknown",
+   "block": "運輸・情報通信・電力・サービス",
+   "entry_price": 2524.0,
+   "entry_date": "2026-11-13",
+   "gap_pct": 6.36,
+   "current_price": 2252.5,
+   "change_pct": -1.47,
+   "return_pct": -10.76,
+   "days_held": 14,
+   "days_remaining": 46
   }
  ],
  "analyzed": 550,
@@ -337,45 +337,45 @@
    "code": "6532",
    "name": "ベイカレント",
    "sector": "Industrials",
-   "price": 14560.0,
-   "change_pct": 0.73,
+   "price": 14765.0,
+   "change_pct": 1.41,
    "stars": 5,
    "judgement": "買い",
-   "entry_price": 14600.0,
-   "stop_loss": 13516.8,
-   "take_profit_1": 16224.8,
-   "entry_gap_pct": 0.27,
+   "entry_price": 15140.0,
+   "stop_loss": 14009.9,
+   "take_profit_1": 16835.2,
+   "entry_gap_pct": 2.54,
    "reasons": [
     "パーフェクトオーダー成立（株価＞5日線＞25日線＞80日線＞120日線）",
-    "同業種平均を+30.0%上回る。セクター内で優位",
-    "直近足は「陽線」",
+    "同業種平均を+24.5%上回る。セクター内で優位",
+    "直近足は「陰線」",
     "ダブルボトム候補: 直近60本以内に近い安さの谷が2回（11155円 / 11375円）出現。底打ち圏の候補",
-    "参考：ボリンジャーバンド+2σは14,569.4円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "参考：ボリンジャーバンド+2σは14,783.2円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "RSI短期9本80.5/長期14本77.0と過熱圏（しきい値70）。飛びつきは非推奨",
+    "RSI短期9本82.2/長期14本78.2と過熱圏（しきい値70）。飛びつきは非推奨",
     "弱気ダイバージェンス: 株価は8,769→12,790円と高値を切り上げたのに、RSIは79.2→76.3と切り下げ（勢いの衰え）　※★には反映していません"
    ],
-   "edge": -13.39,
-   "confidence_label": "34%（64回中22回成功）",
+   "edge": -13.7,
+   "confidence_label": "33%（55回中18回成功）",
    "projection": {
-    "samples": 64,
+    "samples": 55,
     "horizon_days": 90,
-    "up_p50": 18.27,
-    "up_p75": 27.6,
-    "up_p90": 38.22,
-    "down_p50": -14.79,
-    "down_p90": -35.5,
-    "end_p50": 5.35,
+    "up_p50": 22.1,
+    "up_p75": 32.27,
+    "up_p90": 42.11,
+    "down_p50": -12.47,
+    "down_p90": -26.79,
+    "end_p50": 8.73,
     "day_p50": 1.54,
-    "day_p80": 3.5,
+    "day_p80": 3.49,
     "conditional": true,
-    "note": "過去64回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去55回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": true,
-   "overbought_reason": "RSI短期 80.5 が過熱圏（70以上）",
+   "overbought_reason": "RSI短期 82.2 が過熱圏（70以上）",
    "affordable_pick": false,
-   "momentum_pct": 146.22,
+   "momentum_pct": 152.61,
    "rank": 1,
    "block": "機械・電気機器"
   },
@@ -383,266 +383,267 @@
    "code": "7832",
    "name": "BANDAI NAMCO Holdings Inc.",
    "sector": "Consumer Cyclical",
-   "price": 7228.0,
-   "change_pct": -1.55,
+   "price": 7135.0,
+   "change_pct": -1.29,
    "stars": 4,
    "judgement": "監視",
    "entry_price": 7558.0,
-   "stop_loss": 6998.9,
-   "take_profit_1": 8396.7,
-   "entry_gap_pct": 4.57,
+   "stop_loss": 6983.1,
+   "take_profit_1": 8420.3,
+   "entry_gap_pct": 5.93,
    "reasons": [
     "移動平均線は完全整列前。トレンドの土台は形成途中",
-    "RSI短期9本57.5/長期14本60.5は中立圏",
-    "同業種平均を+14.1%上回る。セクター内で優位",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは7,767.5円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "RSI短期9本52.6/長期14本57.3は中立圏",
+    "同業種平均を+9.9%上回る。セクター内で優位",
+    "直近足は「陽線」",
+    "参考：ボリンジャーバンド+2σは7,736.6円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
     "弱気ダイバージェンス: 株価は6,824→7,558円と高値を切り上げたのに、RSIは75.7→65.2と切り下げ（勢いの衰え）　※★には反映していません"
    ],
-   "edge": -7.81,
-   "confidence_label": "36%（116回中42回成功）",
+   "edge": -7.38,
+   "confidence_label": "39%（114回中45回成功）",
    "projection": {
-    "samples": 116,
+    "samples": 114,
     "horizon_days": 90,
-    "up_p50": 8.82,
-    "up_p75": 13.72,
+    "up_p50": 9.87,
+    "up_p75": 15.53,
     "up_p90": 38.63,
-    "down_p50": -11.6,
+    "down_p50": -11.66,
     "down_p90": -17.74,
-    "end_p50": -0.19,
+    "end_p50": 1.54,
     "day_p50": 1.15,
     "day_p80": 2.2,
     "conditional": true,
-    "note": "過去116回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去114回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": false,
    "overbought_reason": "",
    "affordable_pick": false,
-   "momentum_pct": 95.23,
+   "momentum_pct": 95.08,
    "rank": 2,
+   "block": "輸送用機器・精密機器"
+  },
+  {
+   "code": "7550",
+   "name": "Zensho Holdings Co., Ltd.",
+   "sector": "unknown",
+   "price": 13245.0,
+   "change_pct": 1.77,
+   "stars": 3,
+   "judgement": "監視",
+   "entry_price": 14100.0,
+   "stop_loss": 13202.9,
+   "take_profit_1": 15445.7,
+   "entry_gap_pct": 6.46,
+   "reasons": [
+    "移動平均線は完全整列前。トレンドの土台は形成途中",
+    "RSI短期9本49.2/長期14本53.3は中立圏",
+    "直近足は「陽線」",
+    "参考：ボリンジャーバンド+2σは14,198.1円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+   ],
+   "warnings": [
+    "弱気ダイバージェンス: 株価は13,115→14,100円と高値を切り上げたのに、RSIは72.0→65.0と切り下げ（勢いの衰え）　※★には反映していません"
+   ],
+   "edge": -12.6,
+   "confidence_label": "54%（338回中181回成功）",
+   "projection": {
+    "samples": 338,
+    "horizon_days": 90,
+    "up_p50": 17.42,
+    "up_p75": 29.02,
+    "up_p90": 57.33,
+    "down_p50": -7.02,
+    "down_p90": -19.33,
+    "end_p50": 6.48,
+    "day_p50": 1.13,
+    "day_p80": 2.35,
+    "conditional": true,
+    "note": "過去338回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+   },
+   "overbought": false,
+   "overbought_reason": "",
+   "affordable_pick": false,
+   "momentum_pct": 75.26,
+   "rank": 3,
    "block": "輸送用機器・精密機器"
   },
   {
    "code": "3659",
    "name": "NEXON Co., Ltd.",
    "sector": "Communication Services",
-   "price": 3274.0,
-   "change_pct": -0.03,
+   "price": 3236.0,
+   "change_pct": -1.16,
    "stars": 4,
    "judgement": "監視",
    "entry_price": 3356.0,
-   "stop_loss": 3141.3,
-   "take_profit_1": 3678.0,
-   "entry_gap_pct": 2.5,
+   "stop_loss": 3137.7,
+   "take_profit_1": 3683.5,
+   "entry_gap_pct": 3.71,
    "reasons": [
     "移動平均線は完全整列前。トレンドの土台は形成途中",
-    "RSI短期9本63.8/長期14本64.3は中立圏",
-    "同業種平均を+16.1%上回る。セクター内で優位",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは3,445.9円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "RSI短期9本58.5/長期14本61.0は中立圏",
+    "同業種平均を+12.0%上回る。セクター内で優位",
+    "直近足は「陽線」",
+    "参考：ボリンジャーバンド+2σは3,450.8円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [],
-   "edge": -2.06,
-   "confidence_label": "47%（128回中60回成功）",
+   "edge": -2.63,
+   "confidence_label": "43%（121回中52回成功）",
    "projection": {
-    "samples": 128,
+    "samples": 121,
     "horizon_days": 90,
-    "up_p50": 15.77,
-    "up_p75": 28.09,
-    "up_p90": 38.24,
-    "down_p50": -12.62,
-    "down_p90": -32.41,
-    "end_p50": -1.69,
-    "day_p50": 1.22,
+    "up_p50": 15.98,
+    "up_p75": 27.95,
+    "up_p90": 38.21,
+    "down_p50": -13.92,
+    "down_p90": -33.17,
+    "end_p50": -4.16,
+    "day_p50": 1.2,
     "day_p80": 2.44,
     "conditional": true,
-    "note": "過去128回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去121回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": false,
    "overbought_reason": "",
    "affordable_pick": false,
-   "momentum_pct": 72.32,
-   "rank": 3,
-   "block": "繊維・パルプ紙・化学"
-  },
-  {
-   "code": "4911",
-   "name": "Shiseido Company, Limited",
-   "sector": "Consumer Defensive",
-   "price": 4401.0,
-   "change_pct": -0.95,
-   "stars": 5,
-   "judgement": "買い",
-   "entry_price": 4465.0,
-   "stop_loss": 4134.2,
-   "take_profit_1": 4961.2,
-   "entry_gap_pct": 1.45,
-   "reasons": [
-    "パーフェクトオーダー成立（株価＞5日線＞25日線＞80日線＞120日線）",
-    "RSI短期9本63.7/長期14本63.5は中立圏",
-    "同業種平均を+17.7%上回る。セクター内で優位",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは4,599.6円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
-   ],
-   "warnings": [
-    "弱気ダイバージェンス: 株価は4,403→4,442円と高値を切り上げたのに、RSIは75.3→63.6と切り下げ（勢いの衰え）　※★には反映していません",
-    "ダブルトップ候補: 直近60本以内に近い高さの山が2回（4403円 / 4442円）出現。天井圏の警戒サイン候補"
-   ],
-   "edge": -1.79,
-   "confidence_label": "6%（49回中3回成功）",
-   "projection": {
-    "samples": 49,
-    "horizon_days": 90,
-    "up_p50": 6.05,
-    "up_p75": 15.16,
-    "up_p90": 26.04,
-    "down_p50": -13.83,
-    "down_p90": -27.05,
-    "end_p50": -2.71,
-    "day_p50": 1.41,
-    "day_p80": 2.91,
-    "conditional": true,
-    "note": "過去49回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
-   },
-   "overbought": false,
-   "overbought_reason": "",
-   "affordable_pick": false,
-   "momentum_pct": 71.33,
+   "momentum_pct": 72.99,
    "rank": 4,
-   "block": "化学・医薬品"
+   "block": "繊維・パルプ紙・化学"
   },
   {
    "code": "4661",
    "name": "オリエンタルランド",
    "sector": "Consumer Cyclical",
-   "price": 3781.0,
-   "change_pct": 0.0,
+   "price": 3775.0,
+   "change_pct": -0.16,
    "stars": 5,
    "judgement": "買い",
    "entry_price": 3992.0,
-   "stop_loss": 3756.7,
-   "take_profit_1": 4345.0,
-   "entry_gap_pct": 5.58,
+   "stop_loss": 3749.5,
+   "take_profit_1": 4355.8,
+   "entry_gap_pct": 5.75,
    "reasons": [
     "パーフェクトオーダー成立（株価＞5日線＞25日線＞80日線＞120日線）",
-    "RSI短期9本52.9/長期14本57.4は中立圏",
-    "同業種平均を+5.9%上回る。セクター内で優位",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは4,124.7円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "RSI短期9本52.2/長期14本57.0は中立圏",
+    "同業種平均を+6.0%上回る。セクター内で優位",
+    "直近足は「陽線」",
+    "参考：ボリンジャーバンド+2σは4,086.3円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
     "ダブルトップ候補: 直近60本以内に近い高さの山が2回（3992円 / 3984円）出現。天井圏の警戒サイン候補"
    ],
-   "edge": 0.56,
-   "confidence_label": "41%（17回中7回成功）",
+   "edge": 1.6,
+   "confidence_label": "50%（24回中12回成功）",
    "projection": {
-    "samples": 1131,
+    "samples": 24,
     "horizon_days": 90,
-    "up_p50": 10.11,
-    "up_p75": 18.31,
-    "up_p90": 32.01,
-    "down_p50": -13.72,
-    "down_p90": -24.75,
-    "end_p50": -5.08,
+    "up_p50": 7.76,
+    "up_p75": 16.68,
+    "up_p90": 28.34,
+    "down_p50": -10.02,
+    "down_p90": -24.86,
+    "end_p50": -3.16,
     "day_p50": 1.08,
     "day_p80": 2.29,
-    "conditional": false,
-    "note": "過去1131営業日それぞれで買ったと仮定した場合の実測分布（シグナル条件付きの試行が20回未満のため無条件の分布）"
+    "conditional": true,
+    "note": "過去24回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": false,
    "overbought_reason": "",
    "affordable_pick": false,
-   "momentum_pct": 70.85,
+   "momentum_pct": 72.28,
    "rank": 5,
    "block": "化学・医薬品"
   },
   {
-   "code": "7550",
-   "name": "Zensho Holdings Co., Ltd.",
-   "sector": "unknown",
-   "price": 13015.0,
-   "change_pct": -3.49,
-   "stars": 3,
+   "code": "4911",
+   "name": "Shiseido Company, Limited",
+   "sector": "Consumer Defensive",
+   "price": 4352.0,
+   "change_pct": -1.11,
+   "stars": 4,
    "judgement": "監視",
-   "entry_price": 14100.0,
-   "stop_loss": 13216.2,
-   "take_profit_1": 15425.7,
-   "entry_gap_pct": 8.34,
+   "entry_price": 4465.0,
+   "stop_loss": 4132.2,
+   "take_profit_1": 4964.2,
+   "entry_gap_pct": 2.6,
    "reasons": [
     "移動平均線は完全整列前。トレンドの土台は形成途中",
-    "RSI短期9本43.1/長期14本50.0は中立圏",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは14,251.7円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "RSI短期9本59.4/長期14本60.9は中立圏",
+    "同業種平均を+11.2%上回る。セクター内で優位",
+    "直近足は「陽線」",
+    "ダブルボトム候補: 直近60本以内に近い安さの谷が2回（4084円 / 4158円）出現。底打ち圏の候補",
+    "参考：ボリンジャーバンド+2σは4,596.2円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "弱気ダイバージェンス: 株価は13,115→14,100円と高値を切り上げたのに、RSIは72.0→65.0と切り下げ（勢いの衰え）　※★には反映していません"
+    "弱気ダイバージェンス: 株価は4,403→4,442円と高値を切り上げたのに、RSIは75.3→63.6と切り下げ（勢いの衰え）　※★には反映していません",
+    "ダブルトップ候補: 直近60本以内に近い高さの山が2回（4403円 / 4442円）出現。天井圏の警戒サイン候補"
    ],
-   "edge": -12.55,
-   "confidence_label": "54%（336回中182回成功）",
+   "edge": -0.91,
+   "confidence_label": "17%（132回中23回成功）",
    "projection": {
-    "samples": 336,
+    "samples": 132,
     "horizon_days": 90,
-    "up_p50": 17.69,
-    "up_p75": 29.21,
-    "up_p90": 55.28,
-    "down_p50": -6.63,
-    "down_p90": -19.46,
-    "end_p50": 5.68,
-    "day_p50": 1.13,
-    "day_p80": 2.37,
+    "up_p50": 7.67,
+    "up_p75": 19.37,
+    "up_p90": 30.63,
+    "down_p50": -13.3,
+    "down_p90": -27.05,
+    "end_p50": -0.86,
+    "day_p50": 1.41,
+    "day_p80": 2.91,
     "conditional": true,
-    "note": "過去336回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去132回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": false,
    "overbought_reason": "",
    "affordable_pick": false,
-   "momentum_pct": 69.78,
+   "momentum_pct": 71.84,
    "rank": 6,
-   "block": "輸送用機器・精密機器"
+   "block": "化学・医薬品"
   },
   {
    "code": "7581",
    "name": "Saizeriya Co.,Ltd.",
    "sector": "unknown",
-   "price": 8620.0,
-   "change_pct": -3.15,
-   "stars": 3,
-   "judgement": "監視",
+   "price": 8690.0,
+   "change_pct": 0.81,
+   "stars": 5,
+   "judgement": "買い",
    "entry_price": 9130.0,
-   "stop_loss": 8490.7,
-   "take_profit_1": 10088.9,
-   "entry_gap_pct": 5.92,
+   "stop_loss": 8486.3,
+   "take_profit_1": 10095.6,
+   "entry_gap_pct": 5.06,
    "reasons": [
-    "移動平均線は完全整列前。トレンドの土台は形成途中",
-    "RSI短期9本49.8/長期14本53.8は中立圏",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは9,258.9円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "パーフェクトオーダー成立（株価＞5日線＞25日線＞80日線＞120日線）",
+    "RSI短期9本52.0/長期14本55.1は中立圏",
+    "直近足は「陽線」",
+    "参考：ボリンジャーバンド+2σは9,212.7円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
     "弱気ダイバージェンス: 株価は8,820→9,130円と高値を切り上げたのに、RSIは83.0→70.6と切り下げ（勢いの衰え）　※★には反映していません"
    ],
-   "edge": -10.99,
-   "confidence_label": "42%（371回中157回成功）",
+   "edge": -10.64,
+   "confidence_label": "53%（45回中24回成功）",
    "projection": {
-    "samples": 371,
+    "samples": 45,
     "horizon_days": 90,
-    "up_p50": 16.62,
-    "up_p75": 27.79,
-    "up_p90": 40.51,
-    "down_p50": -6.73,
-    "down_p90": -21.43,
-    "end_p50": 6.97,
+    "up_p50": 16.3,
+    "up_p75": 33.19,
+    "up_p90": 41.56,
+    "down_p50": -4.62,
+    "down_p90": -26.37,
+    "end_p50": 7.48,
     "day_p50": 1.17,
     "day_p80": 2.49,
     "conditional": true,
-    "note": "過去371回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去45回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": false,
    "overbought_reason": "",
    "affordable_pick": false,
-   "momentum_pct": 67.54,
+   "momentum_pct": 69.56,
    "rank": 7,
    "block": "輸送用機器・精密機器"
   },
@@ -650,247 +651,217 @@
    "code": "6418",
    "name": "Japan Cash Machine Co., Ltd.",
    "sector": "unknown",
-   "price": 1545.0,
-   "change_pct": -0.19,
+   "price": 1558.0,
+   "change_pct": 0.84,
    "stars": 4,
    "judgement": "監視",
    "entry_price": 1586.0,
-   "stop_loss": 1484.7,
-   "take_profit_1": 1737.9,
-   "entry_gap_pct": 2.65,
+   "stop_loss": 1486.4,
+   "take_profit_1": 1735.4,
+   "entry_gap_pct": 1.8,
    "reasons": [
     "パーフェクトオーダー成立（株価＞5日線＞25日線＞80日線＞120日線）",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは1,625.9円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "直近足は「陽線」",
+    "参考：ボリンジャーバンド+2σは1,643.3円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "RSI短期9本73.5/長期14本70.7と過熱圏（しきい値70）。飛びつきは非推奨"
+    "RSI短期9本75.1/長期14本71.8と過熱圏（しきい値70）。飛びつきは非推奨"
    ],
-   "edge": -10.88,
-   "confidence_label": "22%（98回中22回成功）",
+   "edge": -10.78,
+   "confidence_label": "20%（97回中19回成功）",
    "projection": {
-    "samples": 98,
+    "samples": 97,
     "horizon_days": 90,
-    "up_p50": 19.44,
-    "up_p75": 24.35,
+    "up_p50": 20.34,
+    "up_p75": 25.21,
     "up_p90": 70.57,
-    "down_p50": -14.36,
-    "down_p90": -43.71,
-    "end_p50": -7.5,
+    "down_p50": -13.2,
+    "down_p90": -43.69,
+    "end_p50": -5.27,
     "day_p50": 0.94,
     "day_p80": 1.87,
     "conditional": true,
-    "note": "過去98回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去97回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": true,
-   "overbought_reason": "RSI短期 73.5 が過熱圏（70以上）",
+   "overbought_reason": "RSI短期 75.1 が過熱圏（70以上）",
    "affordable_pick": false,
-   "momentum_pct": 66.84,
+   "momentum_pct": 68.61,
    "rank": 8,
    "block": "機械・電気機器"
   },
   {
-   "code": "6794",
-   "name": "Foster Electric Company, Limited",
-   "sector": "unknown",
-   "price": 4535.0,
-   "change_pct": 0.55,
-   "stars": 2,
-   "judgement": "監視",
-   "entry_price": 4855.0,
-   "stop_loss": 4440.5,
-   "take_profit_1": 5476.8,
-   "entry_gap_pct": 7.06,
+   "code": "9766",
+   "name": "Konami Group Corporation",
+   "sector": "Communication Services",
+   "price": 30900.0,
+   "change_pct": 1.41,
+   "stars": 5,
+   "judgement": "買い",
+   "entry_price": 31640.0,
+   "stop_loss": 29215.6,
+   "take_profit_1": 35276.6,
+   "entry_gap_pct": 2.39,
    "reasons": [
-    "移動平均線は完全整列前。トレンドの土台は形成途中",
-    "RSI短期9本60.9/長期14本63.0は中立圏",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは5,307.5円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "パーフェクトオーダー成立（株価＞5日線＞25日線＞80日線＞120日線）",
+    "RSI短期9本62.0/長期14本63.6は中立圏",
+    "同業種平均を+8.7%上回る。セクター内で優位",
+    "直近足は「陽線」",
+    "参考：ボリンジャーバンド+2σは33,026.8円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "弱気ダイバージェンス: 株価は4,775→4,855円と高値を切り上げたのに、RSIは84.8→73.4と切り下げ（勢いの衰え）　※★には反映していません",
-    "ダブルトップ候補: 直近60本以内に近い高さの山が2回（4775円 / 4855円）出現。天井圏の警戒サイン候補"
+    "弱気ダイバージェンス: 株価は29,345→31,640円と高値を切り上げたのに、RSIは78.9→70.6と切り下げ（勢いの衰え）　※★には反映していません"
    ],
-   "edge": -17.62,
-   "confidence_label": "41%（420回中171回成功）",
+   "edge": -13.35,
+   "confidence_label": "34%（87回中30回成功）",
    "projection": {
-    "samples": 420,
+    "samples": 87,
     "horizon_days": 90,
-    "up_p50": 22.9,
-    "up_p75": 35.39,
-    "up_p90": 56.67,
-    "down_p50": -8.03,
-    "down_p90": -29.65,
-    "end_p50": 11.41,
-    "day_p50": 1.35,
-    "day_p80": 2.78,
+    "up_p50": 18.68,
+    "up_p75": 28.93,
+    "up_p90": 32.69,
+    "down_p50": -10.28,
+    "down_p90": -16.7,
+    "end_p50": 11.51,
+    "day_p50": 1.28,
+    "day_p80": 2.79,
     "conditional": true,
-    "note": "過去420回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去87回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": false,
    "overbought_reason": "",
    "affordable_pick": false,
-   "momentum_pct": 63.28,
+   "momentum_pct": 60.24,
    "rank": 9,
-   "block": "機械・電気機器"
+   "block": "運輸・情報通信・電力・サービス"
   },
   {
    "code": "9616",
    "name": "Kyoritsu Maintenance Co., Ltd.",
    "sector": "unknown",
-   "price": 4095.0,
-   "change_pct": 0.0,
+   "price": 4117.0,
+   "change_pct": 0.54,
    "stars": 3,
    "judgement": "監視",
    "entry_price": 4139.0,
-   "stop_loss": 3936.1,
-   "take_profit_1": 4443.4,
-   "entry_gap_pct": 1.07,
+   "stop_loss": 3936.6,
+   "take_profit_1": 4442.6,
+   "entry_gap_pct": 0.53,
    "reasons": [
     "パーフェクトオーダー成立（株価＞5日線＞25日線＞80日線＞120日線）",
     "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは4,211.5円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "参考：ボリンジャーバンド+2σは4,222.7円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "RSI短期9本74.5/長期14本71.3と過熱圏（しきい値70）。飛びつきは非推奨",
+    "RSI短期9本75.8/長期14本72.1と過熱圏（しきい値70）。飛びつきは非推奨",
     "弱気ダイバージェンス: 株価は4,009→4,057円と高値を切り上げたのに、RSIは75.8→72.4と切り下げ（勢いの衰え）　※★には反映していません",
     "ダブルトップ候補: 直近60本以内に近い高さの山が2回（4009円 / 4057円）出現。天井圏の警戒サイン候補"
    ],
-   "edge": -3.18,
-   "confidence_label": "40%（236回中94回成功）",
+   "edge": -3.27,
+   "confidence_label": "38%（221回中85回成功）",
    "projection": {
-    "samples": 236,
+    "samples": 221,
     "horizon_days": 90,
-    "up_p50": 16.34,
-    "up_p75": 23.04,
-    "up_p90": 29.52,
+    "up_p50": 16.36,
+    "up_p75": 21.21,
+    "up_p90": 26.93,
     "down_p50": -5.59,
-    "down_p90": -18.59,
-    "end_p50": 5.98,
+    "down_p90": -19.39,
+    "end_p50": 6.01,
     "day_p50": 0.95,
     "day_p80": 2.02,
     "conditional": true,
-    "note": "過去236回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
+    "note": "過去221回の同型シグナル（高値ブレイク）で実際に約定した場合の分布"
    },
    "overbought": true,
-   "overbought_reason": "RSI短期 74.5 が過熱圏（70以上）",
+   "overbought_reason": "RSI短期 75.8 が過熱圏（70以上）",
    "affordable_pick": false,
-   "momentum_pct": 62.34,
+   "momentum_pct": 58.23,
    "rank": 10,
    "block": "運輸・情報通信・電力・サービス"
   }
  ],
  "top_sells": [
   {
-   "code": "9519",
-   "name": "9519",
+   "code": "5706",
+   "name": "5706",
+   "sector": "Industrials",
+   "price": 1282.5,
+   "change_pct": -9.97,
+   "stars": 1,
+   "judgement": "売り／様子見",
+   "entry_price": 1756.0,
+   "stop_loss": 1471.6,
+   "take_profit_1": 2182.6,
+   "entry_gap_pct": 36.92,
+   "reasons": [
+    "RSI短期9本43.0/長期14本39.4は中立圏",
+    "直近足は「大陰線」",
+    "強気ダイバージェンス: 株価は1,384→1,046円と安値を切り下げたのに、RSIは17.2→20.4と切り上げ（下げ渋り）　※★には反映していません",
+    "参考：ボリンジャーバンド+2σは2,076.0円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+   ],
+   "warnings": [
+    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
+    "同業種平均に-19.2%劣後。セクター内で見劣りします"
+   ],
+   "edge": null,
+   "confidence_label": "",
+   "projection": {},
+   "overbought": false,
+   "overbought_reason": "",
+   "affordable_pick": false,
+   "momentum_pct": 0.0,
+   "rank": 0,
+   "block": ""
+  },
+  {
+   "code": "7735",
+   "name": "7735",
+   "sector": "Technology",
+   "price": 7718.0,
+   "change_pct": -8.11,
+   "stars": 1,
+   "judgement": "売り／様子見",
+   "entry_price": 8992.0,
+   "stop_loss": 7691.9,
+   "take_profit_1": 10942.2,
+   "entry_gap_pct": 16.51,
+   "reasons": [
+    "RSI短期9本42.0/長期14本38.8は中立圏",
+    "直近足は「大陰線」",
+    "強気ダイバージェンス: 株価は7,125→6,876円と安値を切り下げたのに、RSIは15.6→26.4と切り上げ（下げ渋り）　※★には反映していません",
+    "参考：ボリンジャーバンド+2σは10,594.1円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+   ],
+   "warnings": [
+    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
+    "同業種平均に-3.7%劣後。セクター内で見劣りします"
+   ],
+   "edge": null,
+   "confidence_label": "",
+   "projection": {},
+   "overbought": false,
+   "overbought_reason": "",
+   "affordable_pick": false,
+   "momentum_pct": 0.0,
+   "rank": 0,
+   "block": ""
+  },
+  {
+   "code": "7729",
+   "name": "7729",
    "sector": "unknown",
-   "price": 645.0,
-   "change_pct": -3.87,
+   "price": 12500.0,
+   "change_pct": -7.2,
    "stars": 1,
    "judgement": "売り／様子見",
-   "entry_price": 790.0,
-   "stop_loss": 734.7,
-   "take_profit_1": 872.9,
-   "entry_gap_pct": 22.48,
+   "entry_price": 13850.0,
+   "stop_loss": 11792.3,
+   "take_profit_1": 16936.6,
+   "entry_gap_pct": 10.8,
    "reasons": [
-    "RSI短期9本31.5/長期14本33.6は中立圏",
-    "直近足は「同時線」",
-    "ダブルボトム候補: 直近60本以内に近い安さの谷が2回（652円 / 652円）出現。底打ち圏の候補",
-    "参考：ボリンジャーバンド+2σは767.6円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
-   ],
-   "warnings": [
-    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "ダブルトップ候補: 直近60本以内に近い高さの山が2回（790円 / 776円）出現。天井圏の警戒サイン候補"
-   ],
-   "edge": null,
-   "confidence_label": "",
-   "projection": {},
-   "overbought": false,
-   "overbought_reason": "",
-   "affordable_pick": false,
-   "momentum_pct": 0.0,
-   "rank": 0,
-   "block": ""
-  },
-  {
-   "code": "4385",
-   "name": "4385",
-   "sector": "Consumer Cyclical",
-   "price": 3392.0,
-   "change_pct": -2.19,
-   "stars": 1,
-   "judgement": "売り／様子見",
-   "entry_price": 3995.0,
-   "stop_loss": 3650.6,
-   "take_profit_1": 4511.6,
-   "entry_gap_pct": 17.78,
-   "reasons": [
-    "RSI短期9本46.0/長期14本45.7は中立圏",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは3,915.6円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
-   ],
-   "warnings": [
-    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "同業種平均に-4.9%劣後。セクター内で見劣りします"
-   ],
-   "edge": null,
-   "confidence_label": "",
-   "projection": {},
-   "overbought": false,
-   "overbought_reason": "",
-   "affordable_pick": false,
-   "momentum_pct": 0.0,
-   "rank": 0,
-   "block": ""
-  },
-  {
-   "code": "4732",
-   "name": "4732",
-   "sector": "Consumer Cyclical",
-   "price": 1761.5,
-   "change_pct": -2.19,
-   "stars": 1,
-   "judgement": "売り／様子見",
-   "entry_price": 1913.5,
-   "stop_loss": 1840.0,
-   "take_profit_1": 2023.8,
-   "entry_gap_pct": 8.63,
-   "reasons": [
-    "RSI短期9本33.3/長期14本38.8は中立圏",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは1,888.4円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
-   ],
-   "warnings": [
-    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "同業種平均に-5.5%劣後。セクター内で見劣りします"
-   ],
-   "edge": null,
-   "confidence_label": "",
-   "projection": {},
-   "overbought": false,
-   "overbought_reason": "",
-   "affordable_pick": false,
-   "momentum_pct": 0.0,
-   "rank": 0,
-   "block": ""
-  },
-  {
-   "code": "1911",
-   "name": "1911",
-   "sector": "unknown",
-   "price": 1112.0,
-   "change_pct": -1.16,
-   "stars": 1,
-   "judgement": "売り／様子見",
-   "entry_price": 1393.5,
-   "stop_loss": 1319.1,
-   "take_profit_1": 1505.1,
-   "entry_gap_pct": 25.31,
-   "reasons": [
-    "RSI短期9本36.2/長期14本38.7は中立圏",
-    "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは1,354.5円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "RSI短期9本48.6/長期14本45.2は中立圏",
+    "直近足は「大陰線」",
+    "参考：ボリンジャーバンド+2σは15,457.0円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
     "下降のパーフェクトオーダーが成立。トレンドは弱い状態"
@@ -906,25 +877,26 @@
    "block": ""
   },
   {
-   "code": "3591",
-   "name": "3591",
-   "sector": "Consumer Cyclical",
-   "price": 3713.0,
-   "change_pct": -0.51,
+   "code": "9984",
+   "name": "9984",
+   "sector": "Communication Services",
+   "price": 3169.0,
+   "change_pct": -7.04,
    "stars": 1,
    "judgement": "売り／様子見",
-   "entry_price": 4132.0,
-   "stop_loss": 3887.7,
-   "take_profit_1": 4498.5,
-   "entry_gap_pct": 11.28,
+   "entry_price": 4033.0,
+   "stop_loss": 3303.9,
+   "take_profit_1": 5126.6,
+   "entry_gap_pct": 27.26,
    "reasons": [
-    "RSI短期9本42.0/長期14本45.5は中立圏",
+    "RSI短期9本44.1/長期14本41.1は中立圏",
     "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは4,141.4円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "強気ダイバージェンス: 株価は3,350→2,652円と安値を切り下げたのに、RSIは19.8→25.5と切り上げ（下げ渋り）　※★には反映していません",
+    "参考：ボリンジャーバンド+2σは4,566.8円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
     "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "弱気ダイバージェンス: 株価は3,919→4,132円と高値を切り上げたのに、RSIは75.9→66.6と切り下げ（勢いの衰え）　※★には反映していません"
+    "同業種平均に-18.3%劣後。セクター内で見劣りします"
    ],
    "edge": null,
    "confidence_label": "",
@@ -937,25 +909,26 @@
    "block": ""
   },
   {
-   "code": "3291",
-   "name": "3291",
-   "sector": "unknown",
-   "price": 1911.0,
-   "change_pct": -0.42,
+   "code": "8035",
+   "name": "8035",
+   "sector": "Technology",
+   "price": 8536.0,
+   "change_pct": -6.91,
    "stars": 1,
    "judgement": "売り／様子見",
-   "entry_price": 2259.0,
-   "stop_loss": 2163.9,
-   "take_profit_1": 2401.6,
-   "entry_gap_pct": 18.21,
+   "entry_price": 9694.0,
+   "stop_loss": 8351.7,
+   "take_profit_1": 11707.4,
+   "entry_gap_pct": 13.57,
    "reasons": [
-    "RSI短期9本32.6/長期14本35.7は中立圏",
+    "RSI短期9本46.2/長期14本45.1は中立圏",
     "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは2,183.3円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "ダブルボトム候補: 直近60本以内に近い安さの谷が2回（7502円 / 7598円）出現。底打ち圏の候補",
+    "参考：ボリンジャーバンド+2σは10,015.7円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
     "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "ダブルトップ候補: 直近60本以内に近い高さの山が2回（2057円 / 2040円）出現。天井圏の警戒サイン候補"
+    "同業種平均に-5.6%劣後。セクター内で見劣りします"
    ],
    "edge": null,
    "confidence_label": "",
@@ -968,21 +941,22 @@
    "block": ""
   },
   {
-   "code": "9946",
-   "name": "9946",
+   "code": "6268",
+   "name": "6268",
    "sector": "unknown",
-   "price": 1758.0,
-   "change_pct": -0.34,
+   "price": 3581.0,
+   "change_pct": -5.99,
    "stars": 1,
    "judgement": "売り／様子見",
-   "entry_price": 1800.0,
-   "stop_loss": 1760.1,
-   "take_profit_1": 1859.9,
-   "entry_gap_pct": 2.39,
+   "entry_price": 4306.0,
+   "stop_loss": 3875.9,
+   "take_profit_1": 4951.1,
+   "entry_gap_pct": 20.25,
    "reasons": [
-    "RSI短期9本43.4/長期14本45.1は中立圏",
+    "RSI短期9本47.6/長期14本44.5は中立圏",
     "直近足は「陰線」",
-    "参考：ボリンジャーバンド+2σは1,800.1円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "強気ダイバージェンス: 株価は3,622→3,055円と安値を切り下げたのに、RSIは20.0→27.9と切り上げ（下げ渋り）　※★には反映していません",
+    "参考：ボリンジャーバンド+2σは4,532.1円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
     "下降のパーフェクトオーダーが成立。トレンドは弱い状態"
@@ -998,26 +972,24 @@
    "block": ""
   },
   {
-   "code": "8593",
-   "name": "8593",
+   "code": "8698",
+   "name": "8698",
    "sector": "unknown",
-   "price": 1279.5,
-   "change_pct": -0.2,
+   "price": 537.0,
+   "change_pct": -5.95,
    "stars": 1,
    "judgement": "売り／様子見",
-   "entry_price": 1358.5,
-   "stop_loss": 1316.3,
-   "take_profit_1": 1421.8,
-   "entry_gap_pct": 6.17,
+   "entry_price": 635.0,
+   "stop_loss": 601.7,
+   "take_profit_1": 684.9,
+   "entry_gap_pct": 18.25,
    "reasons": [
-    "RSI短期9本39.5/長期14本41.9は中立圏",
+    "RSI短期9本32.2/長期14本32.4は中立圏",
     "直近足は「陰線」",
-    "ダブルボトム候補: 直近60本以内に近い安さの谷が2回（1281円 / 1268円）出現。底打ち圏の候補",
-    "参考：ボリンジャーバンド+2σは1,348.1円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "参考：ボリンジャーバンド+2σは648.5円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "ダブルトップ候補: 直近60本以内に近い高さの山が2回（1358円 / 1348円）出現。天井圏の警戒サイン候補"
+    "下降のパーフェクトオーダーが成立。トレンドは弱い状態"
    ],
    "edge": null,
    "confidence_label": "",
@@ -1030,26 +1002,25 @@
    "block": ""
   },
   {
-   "code": "9005",
-   "name": "9005",
-   "sector": "Consumer Cyclical",
-   "price": 1538.0,
-   "change_pct": -0.13,
+   "code": "6832",
+   "name": "6832",
+   "sector": "unknown",
+   "price": 2168.0,
+   "change_pct": -5.74,
    "stars": 1,
    "judgement": "売り／様子見",
-   "entry_price": 1694.0,
-   "stop_loss": 1628.8,
-   "take_profit_1": 1791.8,
-   "entry_gap_pct": 10.14,
+   "entry_price": 2354.0,
+   "stop_loss": 2099.3,
+   "take_profit_1": 2736.0,
+   "entry_gap_pct": 8.58,
    "reasons": [
-    "RSI短期9本38.5/長期14本41.6は中立圏",
+    "RSI短期9本48.8/長期14本46.7は中立圏",
     "直近足は「陰線」",
-    "ダブルボトム候補: 直近60本以内に近い安さの谷が2回（1532円 / 1558円）出現。底打ち圏の候補",
-    "参考：ボリンジャーバンド+2σは1,672.8円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "強気ダイバージェンス: 株価は1,972→1,911円と安値を切り下げたのに、RSIは22.5→28.9と切り上げ（下げ渋り）　※★には反映していません",
+    "参考：ボリンジャーバンド+2σは2,520.8円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "同業種平均に-7.0%劣後。セクター内で見劣りします"
+    "下降のパーフェクトオーダーが成立。トレンドは弱い状態"
    ],
    "edge": null,
    "confidence_label": "",
@@ -1062,25 +1033,57 @@
    "block": ""
   },
   {
-   "code": "9993",
-   "name": "9993",
-   "sector": "unknown",
-   "price": 1139.0,
-   "change_pct": 0.0,
+   "code": "5713",
+   "name": "5713",
+   "sector": "Basic Materials",
+   "price": 6273.0,
+   "change_pct": -5.27,
    "stars": 1,
    "judgement": "売り／様子見",
-   "entry_price": 1148.0,
-   "stop_loss": 1138.8,
-   "take_profit_1": 1161.8,
-   "entry_gap_pct": 0.79,
+   "entry_price": 8333.0,
+   "stop_loss": 7455.4,
+   "take_profit_1": 9649.4,
+   "entry_gap_pct": 32.84,
    "reasons": [
-    "RSI短期9本40.1/長期14本42.4は中立圏",
-    "直近足は「同時線」",
-    "参考：ボリンジャーバンド+2σは1,146.3円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+    "移動平均線は完全整列前。トレンドの土台は形成途中",
+    "RSI短期9本43.8/長期14本40.5は中立圏",
+    "直近足は「陰線」",
+    "参考：ボリンジャーバンド+2σは8,723.1円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
    ],
    "warnings": [
-    "下降のパーフェクトオーダーが成立。トレンドは弱い状態",
-    "弱気ダイバージェンス: 株価は1,145→1,147円と高値を切り上げたのに、RSIは54.6→44.9と切り下げ（勢いの衰え）　※★には反映していません"
+    "同業種平均に-22.4%劣後。セクター内で見劣りします",
+    "ダブルトップ候補: 直近60本以内に近い高さの山が2回（8637円 / 8497円）出現。天井圏の警戒サイン候補"
+   ],
+   "edge": null,
+   "confidence_label": "",
+   "projection": {},
+   "overbought": false,
+   "overbought_reason": "",
+   "affordable_pick": false,
+   "momentum_pct": 0.0,
+   "rank": 0,
+   "block": ""
+  },
+  {
+   "code": "4182",
+   "name": "4182",
+   "sector": "unknown",
+   "price": 3181.0,
+   "change_pct": -5.21,
+   "stars": 1,
+   "judgement": "売り／様子見",
+   "entry_price": 3609.0,
+   "stop_loss": 3290.7,
+   "take_profit_1": 4086.5,
+   "entry_gap_pct": 13.45,
+   "reasons": [
+    "RSI短期9本48.8/長期14本46.5は中立圏",
+    "直近足は「陰線」",
+    "強気ダイバージェンス: 株価は2,922→2,833円と安値を切り下げたのに、RSIは18.6→30.2と切り上げ（下げ渋り）　※★には反映していません",
+    "参考：ボリンジャーバンド+2σは3,645.6円（旧版はここを利確目標にしていましたが、検証で劣ったため変更）"
+   ],
+   "warnings": [
+    "下降のパーフェクトオーダーが成立。トレンドは弱い状態"
    ],
    "edge": null,
    "confidence_label": "",
